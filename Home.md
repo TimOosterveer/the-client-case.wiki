@@ -1,9 +1,9 @@
-* Analyseren
+* :mag_right: [Analyse](https://github.com/DikkeTimo/the-client-case/wiki/Analyse)
 
-* Ontwerpen
+* :clipboard: [Ontwerpen](https://github.com/DikkeTimo/the-client-case/wiki/Ontwerpen)
 
-* Bouwen
+* :wrench: [Bouwen](https://github.com/DikkeTimo/the-client-case/wiki/Bouwen)
 
-* Integreren
+* :gem: [Integreren](https://github.com/DikkeTimo/the-client-case/wiki/Integreren)
 
-* Testen
+* :interrobang: [Testen](https://github.com/DikkeTimo/the-client-case/wiki/Testen)
