@@ -4,6 +4,9 @@ Tijdens het bouwen ben ik mijn ideeën/schetsen uit gaan werken in code, dit was
 
 Heb de afgelopen 3 weken erg veel nieuwe dingen geleerd, en daar ben ik trots op! 
 
+Ik heb veel content van wcag.nl gebruikt, op deze site staat precies wat je moet om een site toegankelijk te maken voor iedereen die het web gebruikt.
+
+
 ***
 
 ## Overflow
