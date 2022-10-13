@@ -18,6 +18,20 @@ Nieuwe schetsen:
 <img width="40%" src="https://user-images.githubusercontent.com/62908209/193240171-e1956812-8977-48c3-9b45-c56b51e43a68.jpeg">
 
 
+***
+
+Breakdown schetsen:
+
+<img width="50%" src="https://user-images.githubusercontent.com/62908209/195552549-839ca8cf-6866-421c-95ae-29785c25cd81.jpeg">
+
+<img width="50%" src="https://user-images.githubusercontent.com/62908209/195552725-2b344633-6bb3-4398-a292-847e5514455f.jpeg">
+
+
+
+
+
+
+
 
 
 
