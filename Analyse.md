@@ -11,7 +11,7 @@ Toen de feedback terug kwam van Amy ons contactpersoon, werd het voor mij duidel
 
 ***
 
-## Onze debriefing 
+## Debriefing 
 
 Contactgegevens:
 
