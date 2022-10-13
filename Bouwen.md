@@ -39,6 +39,39 @@ body {
 }
 ```
 
+## Transition
+
+Om het kaartje te openen heb ik gebruikt gemaakt van javascript, het div heeft een display none maar als hier op geklikt wordt het element zichtbaar.
+
+code:
+
+```
+.panel {
+  background-color: rgb(255, 255, 255);
+  display: none;
+  border-radius: 5px;
+  text-align: left;
+  padding: 2em;
+}
+```
+
+```
+var acc = document.getElementsByClassName("accordion");
+var i;
+
+for (i = 0; i < acc.length; i++) {
+  acc[i].addEventListener("click", function () {
+    this.classList.toggle("active");
+
+    var panel = this.nextElementSibling;
+    if (panel.style.display === "block") {
+      panel.style.display = "none";
+    } else {
+      panel.style.display = "block";
+    }
+  });
+}
+```
 
 
 
