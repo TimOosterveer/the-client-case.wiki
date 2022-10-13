@@ -7,6 +7,8 @@ Het analyseren ging erg moeizaam, uit de presentatie die Vervoerregio Amsterdam 
 Er werd verteld dat zei een tool nodig hadden om de toegankelijkheid te kunnen verbeteren voor mensen met een beperking. Mijn eerste interpretatie was om de bestaande website na te maken met functies erbij te maken zoals, een contrast knop en een inzoom functie te maken om te laten zien hoe je dit kunt gebruiken.
 Na overleg met mijn squad en medestudenten van andere squad’s kwam ik tot de conclusie dat het niet de bedoeling was om dit idee uit te werken.
 
+Toen de feedback terug kwam van Amy ons contactpersoon, werd het voor mij duidelijk wat de bedoeling was. Het ontwikkelen van een tool voor Vervoerregio Amsterdam. Deze tool zal worden gebruikt voor partners van Vervoerregio Amsterdam om te laten zien wat zij moeten doen om de toegankelijkheid beter te maken op hun website.
+
 ***
 
 ## Onze debriefing 
