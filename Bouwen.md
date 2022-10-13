@@ -73,6 +73,10 @@ for (i = 0; i < acc.length; i++) {
 }
 ```
 
+## HTML pagina's
+
+Voor dit project heb ik veel html pagina's gebruikt, voor het volgende project wil eigenlijk minder html pagina's om op deze manier nog meer uit te proberen met javascript en css.
+
 
 
 
