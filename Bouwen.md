@@ -26,7 +26,7 @@ pre {
 
 ## Position 
 
-Ook veel bezig geweest met positioneren van elementen, door veel te oefenen hiermee weet ik nu hoe ik dit kan toepassen met relative & absolute. 
+Ook veel bezig geweest met positioneren van elementen, door veel te oefenen hiermee weet ik nu hoe ik dit kan toepassen met relative & absolute. Dit is goed te zien op de home pagina 
 
 ```
 .footer {
