@@ -41,7 +41,7 @@ body {
 
 ## Transition
 
-Om het kaartje te openen heb ik gebruikt gemaakt van javascript, het div heeft een display none maar als hier op geklikt wordt het element zichtbaar.
+Om het kaartje te openen heb ik gebruikt gemaakt van javascript, het div heeft een display none maar als hier op wordt geklikt zal het element zichtbaar worden.
 
 code:
 
