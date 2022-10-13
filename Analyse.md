@@ -1,6 +1,6 @@
 # Analyseren 
 
-Ik ben eerst gaan kijken naar de backlog items, ik begreep in het begin niet goed wat er in de backlog items stond. Daarom ben ik op het verkeerde been begonnen.
+Ik ben eerst gaan kijken naar de backlog items, in het begin begreep ik niet goed wat er in de backlog items stond. Daarom ben ik verkeerd begonnen met analyseren.
 
 Het analyseren ging erg moeizaam, uit de presentatie die Vervoerregio Amsterdam gaf werd niet goed duidelijk wat er van ons verwacht werd.
 
