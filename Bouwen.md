@@ -45,7 +45,7 @@ Om het kaartje te openen heb ik gebruikt gemaakt van javascript, het div heeft e
 
 code:
 
-```
+```css
 .panel {
   background-color: rgb(255, 255, 255);
   display: none;
@@ -55,7 +55,7 @@ code:
 }
 ```
 
-```
+```js
 var acc = document.getElementsByClassName("accordion");
 var i;
 
